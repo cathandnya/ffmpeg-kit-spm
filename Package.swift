@@ -3,9 +3,9 @@
 
 import PackageDescription
 
-let release = "min.v5.1.2.13"
+let release = "min.v5.1.2.14"
 
-let frameworks = ["ffmpegkit": "2a786433c59eb360afded9fa6a24d9f3a41ad20701eaadd14eb419bdc5248b28", "libavcodec": "ef57c2a96c365e07552e53d9359e0588bc4ab8b28f378cec8603f489a2bf1b99", "libavdevice": "249c7eb01ed2f5ffd7d0c1f4c48a1a8ed4bad3bc5e3e94331396149e6d6a63a8", "libavfilter": "c2c76167560aa419bde9846ea2afd378302684fddafb9996cfadb68034307727", "libavformat": "895162425e8dcded28c3be4530d98567cbdc1f4ff8120480a875edd3d3164f49", "libavutil": "5f93be14e84339f5e8031fecb738ceacd2a493c7dba5074e6b0f12bf768072f0", "libswresample": "aa4454a1856fff017ae29ea9d2df845c455a17499dc3856c1b3a7efe1862190f", "libswscale": "51159c86dea0bbb80e133a49e454f27f88ac01f84d8f906883ef6a5ee414ab0e"]
+let frameworks = ["ffmpegkit": "2a786433c59eb360afded9fa6a24d9f3a41ad20701eaadd14eb419bdc5248b28", "libavcodec": "b26eca25fb183cf346a3c7f79d375fb4d441dc0ab6edc34566e9bfdee63a0574", "libavdevice": "baaee51e4ebf93b4a352c46fb6e35caccd36e5c88e0496003911442cf56cc537", "libavfilter": "f3a6da3664a8b1202fefa4c91b3615acd91fad1cd7c46736674d184954941ced", "libavformat": "dd2d7ff3af6220afbd362b6b97f9061b522f9df3f164fe95d6c03116be1abc1f", "libavutil": "b0773ff2aa62343444c86a3163f98ae1135c821e1ae456fe78ba3ba85e3d2447", "libswresample": "b9f9adbe29f1eff33e1faf6d79c5fa3dfbb67b1125d38fdcc7ab81e320c2cc82", "libswscale": "a993f294d2d49ba22c1147a7d22eaa6c5f2d62ef6601b94e6afc5a7bef539680"]
 
 func xcframework(_ package: Dictionary<String, String>.Element) -> Target {
     let url = "https://github.com/cathandnya/ffmpeg-kit-spm/releases/download/\(release)/\(package.key).xcframework.zip"
